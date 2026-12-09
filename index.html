@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18141f">
+  <meta name="description" content="Артём Белов, инженер по внедрению ИИ. Кейсы по интеграциям, автоматизации CRM, 1С и техническому обучению.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Артём Белов · Прикладной ИИ и автоматизация">
+  <meta property="og:description" content="Интеграции, автоматизация и техническое обучение. Проекты, личный вклад и проверка результата.">
+  <meta property="og:image" content="https://aobelov95.github.io/assets/hero.webp">
+  <title>Артём Белов — прикладной ИИ и автоматизация</title>
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="brand" href="#top" aria-label="Артём Белов, на главную"><span class="brand-symbol" aria-hidden="true"><i></i><i></i></span><span>Артём Белов</span></a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="#projects">Проекты</a>
+        <a href="#approach">Как работаю</a>
+        <a href="#contact">Связаться</a>
+      </nav>
+      <a class="header-github" href="https://github.com/aobelov95">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="page hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-label"><span></span> Инженер по внедрению ИИ</p>
+          <h1 id="hero-title">Артём<br>Белов<span>.</span></h1>
+          <p class="hero-summary">Внедряю ИИ в рабочие процессы. Связываю модели, корпоративные системы и задачи людей, которые ими пользуются.</p>
+          <a class="button button-purple" href="#projects">Посмотреть проекты <span aria-hidden="true">↘</span></a>
+        </div>
+        <figure class="hero-art">
+          <img src="./assets/hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+        </figure>
+        <div class="hero-foot">
+          <span>Прикладной ИИ <b>·</b> Интеграции <b>·</b> Техническое обучение</span>
+          <span class="hero-availability"><span class="status-point"></span> Открыт к удалённой работе</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section-pad" aria-labelledby="projects-title">
+      <div class="page">
+        <div class="section-head">
+          <h2 id="projects-title">Избранные <em>проекты</em></h2>
+          <p>Рабочие интеграции и учебная практика. В каждом кейсе — моя часть работы и способ проверки.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Фильтр проектов" hidden>
+          <button type="button" aria-pressed="true" data-filter="all">Все</button>
+          <button type="button" aria-pressed="false" data-filter="ai">ИИ</button>
+          <button type="button" aria-pressed="false" data-filter="automation">Автоматизация</button>
+          <button type="button" aria-pressed="false" data-filter="education">Обучение</button>
+        </div>
+        <span class="sr-only" id="filter-status" role="status"></span>
+        <div class="project-grid">
+          <article class="project" id="calls" data-category="ai automation">
+            <div class="project-visual visual-calls" aria-hidden="true">
+              <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="diagram-arrow">→</span>
+              <div class="visual-document"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>Рабочий сервис</span><span>STT · LLM · REST API</span></div>
+              <h3>Аналитика звонков в CRM</h3>
+              <p>Из аудио звонка сервис готовит расшифровку и краткое резюме для карточки CRM.</p>
+              <details>
+                <summary>Разобрать кейс <span aria-hidden="true"></span></summary>
+                <dl>
+                  <dt>Мой вклад</dt>
+                  <dd>Готовил реализацию на Python и FastAPI с Claude Code, подключил обмен с CRM. Проверил второй источник телефонии в пилоте перед переходом в рабочий режим.</dd>
+                  <dt>Проверка</dt>
+                  <dd>Проверял прохождение звонка до записи результата в CRM. После сбоя распознавания участвовал в восстановлении и повторной обработке.</dd>
+                </dl>
+                <a class="text-link" href="#demo">Посмотреть демонстрацию <span aria-hidden="true">↘</span></a>
+              </details>
+            </div>
+          </article>
+
+          <article class="project" id="crm" data-category="automation">
+            <div class="project-visual visual-crm" aria-hidden="true">
+              <div class="crm-rows"><i></i><i></i><i></i><i></i></div>
+              <div class="crm-check">✓</div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>Рабочая автоматизация</span><span>Битрикс24</span></div>
+              <h3>Перенастройка процессов CRM</h3>
+              <p>Завершил устаревшие процессы и проверил, как по новым правилам создаются задачи и напоминания.</p>
+              <details>
+                <summary>Разобрать кейс <span aria-hidden="true"></span></summary>
+                <dl>
+                  <dt>Мой вклад</dt>
+                  <dd>Подготовил пакетный сценарий, проверил его на копии и выполнил два прогона в рабочей среде.</dd>
+                  <dt>Результат</dt>
+                  <dd>В двух пакетных прогонах завершил 41 564 устаревших экземпляра процессов из двух шаблонов. Новые задачи проверили по сроку и ответственному.</dd>
+                </dl>
+              </details>
+            </div>
+          </article>
+
+          <article class="project" id="marking" data-category="automation">
+            <div class="project-visual visual-marking" aria-hidden="true">
+              <div class="package"><i></i><b></b></div>
+              <span class="diagram-arrow">→</span>
+              <div class="marking-code"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>Рабочее внедрение</span><span>1С:КА · BSL</span></div>
+              <h3>Маркировка продукции в 1С</h3>
+              <p>Доработка расширения для маркировки и формирования упаковок. Один из сценариев проверки — повторная отправка документа.</p>
+              <details>
+                <summary>Разобрать кейс <span aria-hidden="true"></span></summary>
+                <dl>
+                  <dt>Мой вклад</dt>
+                  <dd>Вносил в расширение правки BSL, подготовленные с Claude Code, проверял сценарии маркировки и участвовал в переносе в рабочую базу.</dd>
+                  <dt>Проверка</dt>
+                  <dd>При повторном запуске ошибочного заказа проверили, что документ не отправлялся повторно.</dd>
+                </dl>
+              </details>
+            </div>
+          </article>
+
+          <article class="project" id="training" data-category="ai education">
+            <div class="project-visual visual-training" aria-hidden="true">
+              <div class="training-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="training-target"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>Учебная практика</span><span>RAG · Qdrant · GitHub PR</span></div>
+              <h3>Практикум по прикладному ИИ</h3>
+              <p>Готовил и вёл свой трек в командной программе. Один из практических модулей — векторный поиск по документам.</p>
+              <details>
+                <summary>Разобрать кейс <span aria-hidden="true"></span></summary>
+                <dl>
+                  <dt>Мой вклад</dt>
+                  <dd>Готовил теорию, методички и учебные репозитории. Организовал сдачу работ через pull request и утвердил Qdrant для практикума.</dd>
+                  <dt>Проверка</dt>
+                  <dd>Сравнили поиск по целым документам и фрагментам на восьми учебных запросах. Нужный документ попадал в первые три результата в 4 из 8 случаев при поиске по целым документам и в 8 из 8 при поиске по фрагментам.</dd>
+                </dl>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo-section section-pad" aria-labelledby="demo-title">
+      <div class="page demo-layout">
+        <div class="demo-intro">
+          <p class="eyebrow eyebrow-on-dark"><span></span> Интерактивная демонстрация</p>
+          <h2 id="demo-title">От звонка<br>до карточки</h2>
+          <p>Выбери вымышленный разговор и пройди путь от расшифровки до записи в CRM. Пример работает в браузере на заранее подготовленных данных.</p>
+          <a class="text-link text-link-dark" href="#calls">К кейсу аналитики звонков <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="demo-panel">
+          <form id="demo-form" class="demo-controls" hidden>
+            <div class="field"><label for="scenario">Сценарий звонка</label><select id="scenario"><option value="delivery">Уточнение доставки</option><option value="meeting">Запись на демонстрацию</option></select></div>
+            <button type="submit" class="button button-purple">Запустить <span aria-hidden="true">▶</span></button>
+          </form>
+          <ol class="pipeline" aria-label="Этапы обработки">
+            <li><span>01</span> Расшифровка</li><li><span>02</span> Сводка</li><li><span>03</span> Карточка CRM</li>
+          </ol>
+          <p id="demo-status" class="sr-only" role="status"></p>
+          <div class="demo-output" id="demo-output">
+            <p class="output-label">Пример результата</p>
+            <h3>Уточнение доставки</h3>
+            <p>Клиент попросил перенести доставку на пятницу после 18:00.</p>
+            <p class="demo-next"><strong>Следующий шаг</strong> Подтвердить новое время в чате.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach" class="approach section-pad" aria-labelledby="approach-title">
+      <div class="page">
+        <div class="section-head">
+          <h2 id="approach-title">Как я <em>работаю</em></h2>
+          <p>Мой опыт объединяет прикладной ИИ, внедрение промышленного ПО и техническое обучение.</p>
+        </div>
+        <ol class="approach-list">
+          <li><span aria-hidden="true">01</span><h3>Уточняю процесс</h3><p>Разбираю, где возникает задача, что должна сделать система и по каким признакам пользователь примет результат.</p></li>
+          <li><span aria-hidden="true">02</span><h3>Проверяю на сценариях</h3><p>Начинаю с пилота или копии среды. Отдельно проверяю сбой, повторный запуск и итоговую запись в целевой системе.</p></li>
+          <li><span aria-hidden="true">03</span><h3>Передаю в работу</h3><p>Готовлю практику и учебные стенды. Провёл два вводных воркшопа по ИИ, где разбирали первые проекты от дашборда до Telegram-бота.</p></li>
+        </ol>
+        <div class="public-code">
+          <span class="code-symbol" aria-hidden="true">&lt;/&gt;</span>
+          <div><h3>K8s Config Generator</h3><p>Открытая Python-утилита для генерации манифестов Kubernetes.</p></div>
+          <a class="text-link" href="https://github.com/aobelov95/k8s-config-generator">Посмотреть код <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="page">
+      <div class="footer-main">
+        <div><h2>Обсудим<br>ваш проект<span>?</span></h2><p>Рассматриваю удалённые роли по внедрению ИИ и автоматизации. Если вы пришли с hh.ru, напишите в переписку на площадке.</p></div>
+        <div class="footer-actions"><a class="button button-purple" href="https://t.me/a_belov95">Написать в Telegram <span aria-hidden="true">↗</span></a><a class="text-link text-link-dark" href="https://github.com/aobelov95">Профиль GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="footer-bottom"><span>Артём Белов</span><a href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+    </div>
+  </footer>
+</body>
+</html>
